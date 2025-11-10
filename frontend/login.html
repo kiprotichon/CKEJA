@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login – CKEJA</title>
+  <link rel="stylesheet" href="stlye.css" />
+</head>
+<body>
+  <nav>
+    <div><a href="index.html">CKEJA</a></div>
+    <div><a href="register.html">Register</a></div>
+  </nav>
+
+  <div class="container text-center">
+    <h1>Login to CKEJA</h1>
+    <form onsubmit="login(event)" class="mt-4">
+      <input 
+        name="email" 
+        type="email" 
+        placeholder="Email" 
+        required 
+        autocomplete="email"
+      />
+      <input 
+        name="password" 
+        type="password" 
+        placeholder="Password" 
+        required 
+        autocomplete="current-password"
+      />
+      <button type="submit">Login</button>
+    </form>
+    <p class="mt-4">
+      Don't have an account? <a href="register.html" style="color:#1d4ed8;">Register here</a>
+    </p>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
